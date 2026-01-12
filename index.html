@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JJ OS — Retro Portfolio</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+
+<body>
+  <!-- Desktop -->
+  <div id="desktop">
+
+    <!-- Desktop Icons -->
+    <div class="desktop-icons">
+      <button class="desktop-icon" data-open="aboutWin">
+        <span class="icon">👤</span>
+        <span class="label">About</span>
+      </button>
+
+      <button class="desktop-icon" data-open="projectsWin">
+        <span class="icon">📁</span>
+        <span class="label">Projects</span>
+      </button>
+
+      <button class="desktop-icon" data-open="skillsWin">
+        <span class="icon">🧩</span>
+        <span class="label">Skills</span>
+      </button>
+
+      <button class="desktop-icon" data-open="contactWin">
+        <span class="icon">✉️</span>
+        <span class="label">Contact</span>
+      </button>
+
+      <button class="desktop-icon" data-open="resumeWin">
+        <span class="icon">📄</span>
+        <span class="label">Resume</span>
+      </button>
+    </div>
+
+    <!-- WINDOWS -->
+    <!-- About -->
+    <div class="window" id="aboutWin" style="top: 90px; left: 110px;">
+      <div class="titlebar">
+        <div class="titlebar-left">
+          <span class="win-icon">👤</span>
+          <span class="title">About Me</span>
+        </div>
+        <div class="titlebar-right">
+          <button class="win-btn min" title="Minimize">—</button>
+          <button class="win-btn max" title="Maximize">▢</button>
+          <button class="win-btn close" title="Close">✕</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <h2>Jiban Jyoti Jena</h2>
+        <p class="subtitle">Creative Designer • Motion Artist • Web Developer</p>
+
+        <div class="divider"></div>
+
+        <p>
+          I’m a Mechanical Engineering undergraduate with a strong passion for design,
+          motion graphics, and creative web development.
+        </p>
+        <p>
+          I love building immersive digital experiences by mixing engineering logic with
+          visual storytelling — UI, 3D motion, and interactive web.
+        </p>
+
+        <div class="xp-info">
+          <div><b>Status:</b> Available for internships & freelance</div>
+          <div><b>Location:</b> Odisha, India</div>
+          <div><b>Focus:</b> UI/UX + Motion + Creative Development</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <div class="window" id="projectsWin" style="top: 120px; left: 420px; width: 520px;">
+      <div class="titlebar">
+        <div class="titlebar-left">
+          <span class="win-icon">📁</span>
+          <span class="title">Projects</span>
+        </div>
+        <div class="titlebar-right">
+          <button class="win-btn min">—</button>
+          <button class="win-btn max">▢</button>
+          <button class="win-btn close">✕</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <h2>Featured Work</h2>
+
+        <div class="project">
+          <h3>🪐 Neoverse Portfolio Website</h3>
+          <p>Cinematic portfolio experience with interactive visuals, motion & clean UI.</p>
+          <a class="link" href="#" target="_blank" rel="noreferrer">Open Project</a>
+        </div>
+
+        <div class="project">
+          <h3>☀️ Automated Solar Dryer (Arduino)</h3>
+          <p>Sensor-based automated dryer with temperature/humidity monitoring control.</p>
+          <a class="link" href="#" target="_blank" rel="noreferrer">Open Project</a>
+        </div>
+
+        <div class="project">
+          <h3>✈️ HAL Internship — Investment Casting</h3>
+          <p>Industrial casting workflow study & improvement in aerospace manufacturing.</p>
+          <a class="link" href="#" target="_blank" rel="noreferrer">Open Project</a>
+        </div>
+
+        <div class="project">
+          <h3>🎬 Motion Graphics + Blender Works</h3>
+          <p>3D motion, cinematic renders, logo animations, reels & visual edits.</p>
+          <a class="link" href="#" target="_blank" rel="noreferrer">Open Project</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skills -->
+    <div class="window" id="skillsWin" style="top: 240px; left: 180px; width: 470px;">
+      <div class="titlebar">
+        <div class="titlebar-left">
+          <span class="win-icon">🧩</span>
+          <span class="title">Skills.exe</span>
+        </div>
+        <div class="titlebar-right">
+          <button class="win-btn min">—</button>
+          <button class="win-btn max">▢</button>
+          <button class="win-btn close">✕</button>
+        </div>
+      </div>
+
+      <div class="window-body">
+        <h2>Skill Set</h2>
+
+        <div class="skills-grid">
+          <div class="skill-card">
+            <h3>Design</h3>
+            <ul>
+              <li>Photoshop</li>
+              <li>Illustrator</li>
+              <li>CorelDRAW</li>
+              <li>Figma</li>
+              <li>Canva</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Motion + 3D</h3>
+            <ul>
+              <li>Blender</li>
+              <li>Motion Graphics</li>
+              <li>GSAP</li>
+              <li>Three.js</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Web</h3>
+            <ul>
+              <li>HTML / CSS</li>
+              <li>JavaScript</li>
+              <li>React</li>
+              <li>UI/UX</li>
+            </ul>
+          </div>
+
+          <div class="skill-card">
+            <h3>Engineering</h3>
+            <ul>
+              <li>Fusion 360</li>
+              <li>CATIA V5</li>
+              <li>Arduino</li>
+              <li>Manufacturing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact -->
+    <div class="window" id="contactWin" style="top: 260px; left: 680px; width: 460px;">
+      <div class="titlebar">
+        <div class="titlebar-left">
+          <span class="win-icon">✉️</span>
+          <span class="title">Contact</span>
+        </div>
+        <div class="titlebar-right">
+          <button class="win-btn min">—</button>
+          <button class="win-btn max">▢</button>
+          <button class="win-btn close">✕</button>
+        </div>
+      </div>
+
+      <div class="window-body">
+        <h2>Let’s Connect</h2>
+        <p>If you want to collaborate, feel free to message me.</p>
+
+        <div class="contact-box">
+          <div><b>Email:</b> <a href="mailto:jibanjyoti12042004@gmail.com">jibanjyoti12042004@gmail.com</a></div>
+          <div><b>LinkedIn:</b> <a href="#" target="_blank" rel="noreferrer">linkedin.com/in/yourprofile</a></div>
+          <div><b>Instagram:</b> <a href="#" target="_blank" rel="noreferrer">@yourhandle</a></div>
+        </div>
+
+        <a class="xp-button" href="mailto:jibanjyoti12042004@gmail.com?subject=Portfolio%20Contact">
+          Send Email
+        </a>
+      </div>
+    </div>
+
+    <!-- Resume -->
+    <div class="window" id="resumeWin" style="top: 70px; left: 720px; width: 420px;">
+      <div class="titlebar">
+        <div class="titlebar-left">
+          <span class="win-icon">📄</span>
+          <span class="title">Resume</span>
+        </div>
+        <div class="titlebar-right">
+          <button class="win-btn min">—</button>
+          <button class="win-btn max">▢</button>
+          <button class="win-btn close">✕</button>
+        </div>
+      </div>
+      <div class="window-body">
+        <h2>Resume Download</h2>
+        <p>Download my resume in PDF format.</p>
+        <a class="xp-button" href="./assets/resume.pdf" download>
+          Download Resume
+        </a>
+        <p class="note">Tip: Replace <code>assets/resume.pdf</code> with your resume file.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Taskbar -->
+  <div id="taskbar">
+    <button id="start-btn">
+      <span class="start-logo">🟦</span>
+      Start
+    </button>
+
+    <div id="taskbar-apps"></div>
+
+    <div id="taskbar-right">
+      <span id="clock">00:00</span>
+    </div>
+  </div>
+
+  <!-- Start Menu -->
+  <div id="start-menu" class="hidden">
+    <div class="start-header">
+      <div class="start-avatar">👨‍💻</div>
+      <div class="start-name">
+        <div class="name">Jiban Jyoti Jena</div>
+        <div class="role">Creative Designer</div>
+      </div>
+    </div>
+
+    <div class="start-list">
+      <button class="start-item" data-open="aboutWin">👤 About Me</button>
+      <button class="start-item" data-open="projectsWin">📁 Projects</button>
+      <button class="start-item" data-open="skillsWin">🧩 Skills</button>
+      <button class="start-item" data-open="contactWin">✉️ Contact</button>
+      <button class="start-item" data-open="resumeWin">📄 Resume</button>
+    </div>
+
+    <div class="start-footer">
+      <a class="shutdown" href="https://google.com" target="_blank" rel="noreferrer">Log Off</a>
+    </div>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>
